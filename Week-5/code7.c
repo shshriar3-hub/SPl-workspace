@@ -23,5 +23,5 @@ int main()
       arr3[i]=arr2[i]+arr1[i];
       printf("%d\n",arr3[i]);
   }
-
+return 0;
 }
