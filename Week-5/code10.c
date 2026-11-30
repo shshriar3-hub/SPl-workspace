@@ -21,7 +21,6 @@ int main()
           if(arr[i]==p)
           {
              printf("Found index at %d\n Number is %d",i,p);
-             found=1;
              break;
           }
       }
