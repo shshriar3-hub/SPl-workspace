@@ -21,11 +21,9 @@ int main()
           if(arr[i]==p)
           {
              printf("Found index at %d\n Number is %d",i,p);
-             break;
+             return 0;
           }
       }
-      
-      return 0;
       
   for(int i=0;i<n;i++)
       { if(arr[i]!=p)
@@ -35,5 +33,4 @@ int main()
           }
       }
       return 0;
-  }  
-    
+  }
