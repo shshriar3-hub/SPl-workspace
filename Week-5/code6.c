@@ -21,5 +21,5 @@ int main()
    }
   printf("Sum of even index is = %d ",sum);
 
-
+return 0;
 }
