@@ -1,7 +1,7 @@
 #include<stdio.h>
 int main()
 
-   //WAP that will take n integers into an array, and then search a number into that array. If found then print its index. If not found then print “NOT FOUND”.
+   
   {
       int n,arr[100];
       printf("Enter n: ");
