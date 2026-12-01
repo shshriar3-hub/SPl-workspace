@@ -28,8 +28,8 @@ int main()
       { if(arr[i]!=p)
           {
               printf("NOT FOUND");
-              break;
+              return 0;
           }
       }
-      return 0;
+      
   }
