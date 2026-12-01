@@ -12,5 +12,6 @@ int main() { // WAP that will take n integer numbers into an array, and then
     for (int i = n; i > 0; i--) {
         printf(" %d", arr[i]);
     }
+  
     return 0;
 }
